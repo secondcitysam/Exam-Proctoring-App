@@ -1,0 +1,10 @@
+import client from "./client";
+
+export async function uploadFile(file) {
+  const form = new FormData();
+  form.append("file", file);
+  const { data } = await client.post("/api/files/upload", form, {
+    headers: { "Content-Type": "multipart/form-data" },
+  });
+  return data; // { url }
+}

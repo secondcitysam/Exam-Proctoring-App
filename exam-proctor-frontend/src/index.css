@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+body { @apply bg-crt-bg text-white; }
+.crt { background-image: theme('backgroundImage.scanlines'); background-size: theme('backgroundSize.scanlines'); }
